@@ -1,0 +1,3 @@
+# Text length and native snapshot
+
+Limits4/8/12; initial both AB and8. Native single-line strips LF/CR; textarea normalizes CR forms to LF. Model snapshot accepts actual string representations with no line breaks in single-line or CR in textarea. Analyze bounded24 units, enumerate raw UTF-16 hex, pair high/low surrogates for scalar count, reject unpaired surrogate counts. Host Intl.Segmenter observes spans when available, otherwise unavailable; curated explicit references only, no universal oracle. Apply allows well-formed fields within selected unit limit, changed snapshots only. Native tooLong observed separately from mathematical gate. Upper SVG x8+20i, y12 width18 height29; lower x8+20start, y49 width20(end-start)-2 height24. No storage.
