@@ -1,0 +1,17 @@
+name: Length proof issue
+description: Report reproducible fictional text measurement
+title: "[Length] "
+body:
+  - type: textarea
+    id: state
+    attributes:
+      label: Synthetic fixture only, field, limit and browser
+      description: No private text.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Expected and actual native or numeric receipt
+    validations:
+      required: true
