@@ -1,0 +1,3 @@
+# Verification
+
+Curated independent fixtures reference explicit code-unit/scalar/cluster spans, malformed surrogate cases and363 synthetic limit/field combinations. Hosted eight journeys compare actual native maxlength and user typing, supplementary text insertion, isolated synthetic clipboard paste with native inputType, script assignment over-limit and native flag, limit change, line sanitization, curated clusters/actual SVG spans, Apply/Undo/Reset, routes/custom404, strict viewport width and local GET-only. Node and browser gate Pages, separate CodeQL full JS extraction/Actions. Hosted results pending execution. No universal segmentation oracle.
